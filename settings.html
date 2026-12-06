@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Company System</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="employees.html">Employees</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="attendance.html">Attendance</a></li>
+            <li><a href="salaries.html">Salaries</a></li>
+            <li><a class="active" href="settings.html">Settings</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h1>System Settings</h1>
+        <p>Manage your company information</p>
+
+        <div class="Employees-section">
+            <h2>Company Information</h2>
+
+            <div class="employee-controls">
+                <input type="text" id="companyName" placeholder="Company Name">
+                <input type="text" id="managerName" placeholder="Manager Name">
+                <input type="email" id="companyEmail" placeholder="Company Email">
+
+                <select id="currency">
+                    <option value="EGP">EGP - Egyptian Pound</option>
+                    <option value="USD">USD - US Dollar</option>
+                    <option value="EUR">EUR - Euro</option>
+                </select>
+
+                <button class="add-btn" onclick="saveSettings()">
+                    Save Settings
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="settings.js"></script>
+</body>
+</html>

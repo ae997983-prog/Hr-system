@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Company System</h2>
+        <ul>
+            <li><a class="active" href="index.html">Dashboard</a></li>
+            <li><a href="employees.html">Employees</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="attendance.html">Attendance</a></li>
+            <li><a href="salaries.html">Salaries</a></li>
+            <li><a href="settings.html">Settings</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h1>Dashboard</h1>
+        <p>Welcome to Company Management System</p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Employees</h3>
+                <p id="totalEmployees">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Departments</h3>
+                <p id="totalDepartments">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Salaries</h3>
+                <p id="totalSalaries">0 EGP</p>
+            </div>
+
+            <div class="card">
+                <h3>Active Employees</h3>
+                <p id="activeEmployees">0</p>
+            </div>
+        </div>
+
+        <div class="Employees-section">
+            <h2>Employees Overview</h2>
+            <div id="employeeChart" class="chart"></div>
+        </div>
+
+        <div class="Employees-section">
+            <h2>Recent Employees</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Position</th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="recentEmployees"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

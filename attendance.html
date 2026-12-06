@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Company System</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="employees.html">Employees</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a class="active" href="attendance.html">Attendance</a></li>
+            <li><a href="salaries.html">Salaries</a></li>
+            <li><a href="settings.html">Settings</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h1>Attendance Management</h1>
+        <p>Track employee attendance and working hours</p>
+
+        <div class="Employees-section">
+            <h2>Employee Attendance</h2>
+
+            <div class="employee-controls">
+                <input type="date" id="attendanceDate">
+
+                <select id="attendanceEmployee">
+                    <option value="">Select Employee</option>
+                </select>
+
+                <button class="add-btn" onclick="checkIn()">Check In</button>
+                <button class="add-btn" onclick="checkOut()">Check Out</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Employee</th>
+                        <th>Date</th>
+                        <th>Check In</th>
+                        <th>Check Out</th>
+                        <th>Working Hours</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="attendanceList"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="attendance.js"></script>
+</body>
+</html>

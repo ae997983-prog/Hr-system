@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employees Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Company System</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a class="active" href="employees.html">Employees</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="attendance.html">Attendance</a></li>
+            <li><a href="salaries.html">Salaries</a></li>
+            <li><a href="settings.html">Settings</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h1>Employees Management</h1>
+        <p>Manage your company employees</p>
+
+        <div class="Employees-section">
+            <h2>All Employees</h2>
+
+            <div class="employee-controls">
+                <input type="text" id="searchEmployee"
+                    placeholder="Search Employee..."
+                    oninput="displayEmployees()">
+
+                <select id="employeeDepartment" onchange="displayEmployees()">
+                    <option value="">All Departments</option>
+                </select>
+
+                <button class="add-btn" onclick="openModal()">+ Add Employee</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Position</th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="employeeList"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="modal" id="employeeModal">
+        <div class="modal-content">
+            <h2>Add New Employee</h2>
+
+            <input type="text" id="employeeName" placeholder="Employee Name">
+            <input type="text" id="employeePosition" placeholder="Position">
+
+            <select id="newEmployeeDepartment">
+                <option value="">Select Department</option>
+            </select>
+
+            <input type="number" id="employeeSalary" placeholder="Salary">
+
+            <button class="add-btn" onclick="addEmployee()">Save Employee</button>
+            <button onclick="closeModal()">Cancel</button>
+        </div>
+    </div>
+
+    <script src="employees.js"></script>
+</body>
+</html>
